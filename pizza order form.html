@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Pizza Ordering Form</title>
+</head>
+<body>
+
+    <h1>Pizza Ordering Form</h1>
+
+    <form action="#" method="post">
+        
+        <h2>Contact Information</h2>
+    <table>
+        <tr>
+            <td><label for="name">Name:</label></td>
+            <td><input type="text" id="name" name="name" required></td>
+        </tr>
+        <tr>
+            <td><label for="phone">Phone:</label></td>
+            <td><input type="tel" id="phone" name="phone" required></td>
+        </tr>
+        <tr>
+            <td><label for="email">Email:</label></td>
+            <td><input type="email" id="email" name="email" required></td>
+        </tr>
+    </table>
+
+        <h2>Select Pizza Size</h2>
+        <label for="size">Pizza Size:</label>
+        <select id="size" name="size" required>
+            <option value="">--Select Size--</option>
+            <option value="medium">Medium</option>
+            <option value="large">Large</option>
+            <option value="xlarge">XLarge</option>
+        </select>
+
+        <h2>Select Sauce</h2>
+        <input type="radio" id="marinara" name="sauce" value="marinara" required>
+        <label for="marinara">Marinara</label><br>
+        
+        <input type="radio" id="ranch" name="sauce" value="ranch">
+        <label for="ranch">Ranch</label><br>
+        
+        <input type="radio" id="nosauce" name="sauce" value="none">
+        <label for="nosauce">No Sauce</label>
+
+        <h2>Select Toppings</h2>
+        <input type="checkbox" id="pepperoni" name="topping" value="pepperoni">
+        <label for="pepperoni">Pepperoni</label>
+        
+        <input type="checkbox" id="sausage" name="topping" value="sausage">
+        <label for="sausage">Sausage</label><br>
+
+        <input type="checkbox" id="mushroom" name="topping" value="mushroom">
+        <label for="mushroom">Mushroom</label>
+        
+        <input type="checkbox" id="bacon" name="topping" value="bacon">
+        <label for="bacon">Bacon</label><br>
+        
+        <input type="checkbox" id="peppers" name="topping" value="peppers">
+        <label for="peppers">Peppers</label>
+        
+        <input type="checkbox" id="onions" name="topping" value="onions">
+        <label for="onions">Onions</label>
+
+        <h2>Additional Instructions</h2>
+        <textarea name="instructions" rows="4" cols="30" placeholder="Add instructions"></textarea>
+        <br>
+        
+        <input type="submit" value="Submit">
+
+    </form>
+
+    <h2>List of My Favorite Games</h2>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Developer</th>
+                <th>Title</th>
+                <th>Year</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td rowspan="2">Bungie</td>
+                <td>Destiny (lol yes seriously)</td>
+                <td>2014</td>
+            </tr>
+            <tr>
+                <td>Destiny 2 (yes seriously X2)</td>
+                <td>2017</td>
+            </tr>
+            <tr>
+                <td>Hazelight</td>
+                <td>It Takes Two</td>
+                <td>2025</td>
+            </tr>
+            <tr>
+                <td>Sandfall</td>
+                <td>Clair Obscur: Expedition 33</td>
+                <td>2025</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="3">Count: 4</td>
+            </tr>
+        </tfoot>
+    </table>
+
+</body>
+</html>
